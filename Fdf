@@ -1,0 +1,51 @@
+local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
+
+local Window = Rayfield:CreateWindow({
+   Name = "PISIT x TATA | Player & Cheat",
+   LoadingTitle = "PISIT x TATA",
+   LoadingSubtitle = "by zxtata0",
+   ConfigurationSaving = {
+      Enabled = false,
+      FolderName = nil,
+      FileName = "PISITxTATA"
+   },
+   Discord = {
+      Enabled = false,
+      Invite = "noinvitelink",
+      RememberJoins = true
+   },
+   KeySystem = false
+})
+
+-- แท็บ Player
+local PlayerTab = Window:CreateTab("Player", 4483362458)
+
+-- แท็บ ช่วยเล่น
+local AssistTab = Window:CreateTab("ช่วยเล่น", 4483362458)
+
+-- Section: สคริปต์ Executor Helper
+local Section = AssistTab:CreateSection("สคริปต์ Executor Helper")
+
+-- ปุ่ม: สคริปต์ผลักคน
+local PushButton = AssistTab:CreateButton({
+   Name = "สคริปต์ผลักคน",
+   Callback = function()
+       -- ใส่โค้ดสคริปต์ผลักคนตรงนี้
+   end,
+})
+
+-- ปุ่ม: สคริปต์บิน
+local FlyButton = AssistTab:CreateButton({
+   Name = "สคริปต์บิน",
+   Callback = function()
+       -- ใส่โค้ดสคริปต์บินตรงนี้
+   end,
+})
+
+-- ปุ่ม: สคริปต์หยุดเวลา
+local FreezeTimeButton = AssistTab:CreateButton({
+   Name = "สคริปต์หยุดเวลา",
+   Callback = function()
+       -- ใส่โค้ดสคริปต์หยุดเวลาตรงนี้
+   end,
+})
